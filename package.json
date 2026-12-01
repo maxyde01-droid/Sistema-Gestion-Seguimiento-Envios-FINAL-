@@ -1,0 +1,27 @@
+{
+  "name": "sistemaenvios",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxyde01-droid/Sistema-Gestion-Seguimiento-Envios-FINAL-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/maxyde01-droid/Sistema-Gestion-Seguimiento-Envios-FINAL-/issues"
+  },
+  "homepage": "https://github.com/maxyde01-droid/Sistema-Gestion-Seguimiento-Envios-FINAL-#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mssql": "^12.8.3"
+  }
+}
