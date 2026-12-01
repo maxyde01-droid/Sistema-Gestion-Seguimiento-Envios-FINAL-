@@ -3,9 +3,11 @@ const express = require("express");
 const path = require("path");
 
 const app = express();
+const enviosRoutes = require("./routes/envios");
 const PORT = 3000;
 
 app.use(express.json());
+app.use("/api/envios", enviosRoutes);
 
 app.use(express.static(path.join(__dirname, "frontend")));
 
